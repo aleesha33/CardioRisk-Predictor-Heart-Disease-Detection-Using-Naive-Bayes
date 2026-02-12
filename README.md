@@ -1,0 +1,2 @@
+# CardioRisk-Predictor-Heart-Disease-Detection-Using-Naive-Bayes
+A machine learning project that predicts the likelihood of heart disease using the Framingham Heart Study dataset. Naive Bayes is applied after data cleaning and feature engineering, followed by model evaluation using accuracy and classification metrics. This project demonstrates an end-to-end ML pipeline for healthcare risk prediction.
